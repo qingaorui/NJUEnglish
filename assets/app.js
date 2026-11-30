@@ -401,7 +401,7 @@
   /* --- 3. summary 完形 --- */
   function clozeBlankEl(k) {
     var v = state.answers.cloze[k] || "";
-    return '<span class="blank' + (v ? " filled" : " empty") + '" data-blank="' + k + '" data-role="cloze"' +
+    return '<span class="blank' + (v ? " filled" : " empty") + '" data-act="blank" data-blank="' + k + '" data-role="cloze"' +
       ' data-ph="' + k + '">' + esc(v) + '</span>';
   }
 
@@ -435,7 +435,7 @@
       var cur = state.answers.bankFill[it.id] || "";
       var pieces = String(it.sentence).split(/_{3,}/).map(esc);
       var inner = pieces.length > 1
-        ? pieces[0] + '<span class="blank' + (cur ? " filled" : " empty") + '" data-blank="' + it.id + '" data-role="bankFill" data-ph="—">' + esc(cur) + '</span>' + pieces.slice(1).join("")
+        ? pieces[0] + '<span class="blank' + (cur ? " filled" : " empty") + '" data-act="blank" data-blank="' + it.id + '" data-role="bankFill" data-ph="—">' + esc(cur) + '</span>' + pieces.slice(1).join("")
         : esc(it.sentence);
       return '<div class="srow"><span class="n">' + it.id + '.</span><div class="content">' +
         '<div class="sentence">' + inner + '</div>' +
@@ -923,9 +923,7 @@
     }
     if (act === "chip") { onChip(t.dataset.role, t.dataset.letter); return; }
     if (act === "hint") {
-      var inp = $('.inp[data-role="' + t.dataset.role + '"]:placeholder-shown') || $(".inp");
-      if (inp) { inp.focus(); }
-      toast("原形词：" + t.querySelector(".w").textContent);
+      toast("原形词：" + t.querySelector(".w").textContent + "（需要改词形后再填入句子）");
       return;
     }
     if (act === "blank") { onBlank(t.dataset.role, t.dataset.blank); return; }
