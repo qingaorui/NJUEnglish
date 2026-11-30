@@ -2,9 +2,15 @@
 
 > 三层次大学英语读写课程　Units 1–6　Passage A / Passage B　（**读写部分**，暂不含听力）
 
+**在线访问**：<https://qingaorui.github.io/NJUEnglish/>
+**仓库**：<https://github.com/qingaorui/NJUEnglish>
+
 一个**纯前端、零依赖、双击即用**的机考模拟网页。完全按照课程《机考考试题说明（2026）》的七个板块与分值权重搭建，用于考前的整套计时演练与逐题复盘。
 
-打开方式：双击 `index.html`（推荐 Edge / Chrome），或直接拖进浏览器。无需联网、无需安装、无后端。
+打开方式（任选其一）：
+
+- 在线：直接访问上面的 GitHub Pages 地址（手机、平板同样可用）。
+- 本地：双击 `index.html`（推荐 Edge / Chrome），或拖进浏览器。无需联网、无需安装、无后端。
 
 ---
 
