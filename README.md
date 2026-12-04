@@ -50,6 +50,7 @@
 - 读写其余各项：读写课本 Units 1–6 的 12 篇 Passage A / B；**词汇题（选词 / 词形 / 词意）的答案词全部取自课本 Units 1–6 的「Words and Phrases」词表**，释义直接采用课本英文释义。
 
 > 听力原文由语音识别整理，人名、机构名与个别数字可能有误差，**以音频为准**。
+> 例外：**Session 1.1 Activity 7（Here Comes Mirada）** 为电影片段，语音识别误听较多（如 acialist ruptured a disk、Details of your incompetence、Auto Universe 等），已按影片官方字幕逐句校订，并加上说话人标注。
 
 ## 四、目录结构
 
